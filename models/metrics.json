@@ -1,0 +1,38 @@
+{
+  "CIPRO": {
+    "accuracy": 0.7817,
+    "mcc": 0.5484,
+    "f1": 0.7149,
+    "auc": 0.9346,
+    "precision_S": 0.763,
+    "recall_S": 0.992,
+    "precision_I": 0.0,
+    "recall_I": 0.0,
+    "precision_R": 0.882,
+    "recall_R": 0.683
+  },
+  "CEFTRIAXONE": {
+    "accuracy": 0.835,
+    "mcc": 0.6321,
+    "f1": 0.783,
+    "auc": 0.9347,
+    "precision_S": 0.829,
+    "recall_S": 0.993,
+    "precision_I": 0.0,
+    "recall_I": 0.0,
+    "precision_R": 0.877,
+    "recall_R": 0.782
+  },
+  "AMOXICILLIN": {
+    "accuracy": 0.7983,
+    "mcc": 0.5724,
+    "f1": 0.7323,
+    "auc": 0.9337,
+    "precision_S": 0.829,
+    "recall_S": 0.983,
+    "precision_I": 0.0,
+    "recall_I": 0.0,
+    "precision_R": 0.691,
+    "recall_R": 0.802
+  }
+}
